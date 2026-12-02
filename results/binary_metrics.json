@@ -1,0 +1,91 @@
+{
+  "task": "binary",
+  "classes": [
+    "normal",
+    "attack"
+  ],
+  "config": {
+    "task": "binary",
+    "data_dir": "data",
+    "hidden": [
+      128,
+      64
+    ],
+    "dropout": 0.2,
+    "epochs": 30,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "val_frac": 0.1,
+    "no_class_weights": false,
+    "seed": 42
+  },
+  "logistic_regression_baseline": {
+    "accuracy": 0.7450762952448545,
+    "macro_f1": 0.7444376159879043,
+    "per_class": {
+      "normal": {
+        "precision": 0.6419770773638969,
+        "recall": 0.9228709710637422,
+        "f1": 0.7572134679565714,
+        "support": 9711
+      },
+      "attack": {
+        "precision": 0.9127446411929171,
+        "recall": 0.6105353385802229,
+        "f1": 0.7316617640192371,
+        "support": 12833
+      }
+    },
+    "confusion_matrix": [
+      [
+        8962,
+        749
+      ],
+      [
+        4998,
+        7835
+      ]
+    ],
+    "detection_rate": 0.6105353385802229,
+    "false_alarm_rate": 0.07712902893625785,
+    "params": 246,
+    "best_epoch": 30,
+    "train_seconds": 6.8,
+    "val_accuracy": 0.9815829165674367
+  },
+  "mlp": {
+    "accuracy": 0.7638839602555003,
+    "macro_f1": 0.7634433049809,
+    "per_class": {
+      "normal": {
+        "precision": 0.6589164131537013,
+        "recall": 0.9367727319534549,
+        "f1": 0.7736531020113109,
+        "support": 9711
+      },
+      "attack": {
+        "precision": 0.929732204165713,
+        "recall": 0.6330554040364684,
+        "f1": 0.753233507950489,
+        "support": 12833
+      }
+    },
+    "confusion_matrix": [
+      [
+        9097,
+        614
+      ],
+      [
+        4709,
+        8124
+      ]
+    ],
+    "detection_rate": 0.6330554040364684,
+    "false_alarm_rate": 0.06322726804654516,
+    "params": 24130,
+    "best_epoch": 22,
+    "train_seconds": 46.0,
+    "val_accuracy": 0.9970627927284273
+  }
+}
